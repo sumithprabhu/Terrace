@@ -30,3 +30,5 @@ A peer to peer match room for football fans: predict the score, chat live, and w
 Current version: **v1.0.0**. See all releases on [GitHub](https://github.com/sumithprabhu/Terrace/releases).
 
 <!-- update 2026-08-25 #1 -->
+
+<!-- update 2026-03-17 #1 -->
