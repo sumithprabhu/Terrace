@@ -21,3 +21,6 @@ terrace-storage/
 # OS/editor cruft
 .DS_Store
 *.log
+
+# added 2026-03-17
+*.log
