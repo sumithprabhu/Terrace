@@ -28,3 +28,5 @@ A peer to peer match room for football fans: predict the score, chat live, and w
 | Linux (.deb) | [terrace_1.0.0_amd64.deb](https://github.com/sumithprabhu/Terrace/releases/download/v1.0.0/terrace_1.0.0_amd64.deb) |
 
 Current version: **v1.0.0**. See all releases on [GitHub](https://github.com/sumithprabhu/Terrace/releases).
+
+<!-- update 2026-08-25 #1 -->
