@@ -32,3 +32,5 @@ Current version: **v1.0.0**. See all releases on [GitHub](https://github.com/sum
 <!-- update 2026-08-25 #1 -->
 
 <!-- update 2026-03-17 #1 -->
+
+<!-- update 2026-09-14 #2 -->
